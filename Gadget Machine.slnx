@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Gadget Machine.vcxproj" Id="b91d9ca3-573b-452b-b55c-98580e03fd45" />
+</Solution>
